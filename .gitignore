@@ -1,0 +1,38 @@
+# Fichiers Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Fichiers temporaires de l'éditeur
+*.swp
+*.swo
+*~
+
+# Fichiers de configuration utilisateur Jupyter
+.jupyter/
+.ipython/
+
+# Fichiers de sortie
+*.out
+*.log
+
+# Données générées
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env/
+
+# Dépendances Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
