@@ -9,7 +9,10 @@
 > Entraînement et métriques de performance de l’apprentissage  
 > Travail individuel  
 > Date de remise : le lundi 16 mars 2026  
+<<<<<<< HEAD
 
+=======
+>>>>>>> 6d80112eac489c5df0ee8fd498599aab13a9b3ee
 
 ## Développement
 
